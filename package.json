@@ -1,0 +1,22 @@
+{
+  "name": "playwright-pom-ts",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "test": "npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:report": "npx playwright show-report",
+    "install:browsers": "npx playwright install",
+    "test:headed:allure": "node ./scripts/run-and-allure.js",
+    "allure:generate": "node ./scripts/allure-generate.js"
+  },
+  "devDependencies": {
+    "playwright": "^1.38.0",
+    "@playwright/test": "^1.38.0",
+    "typescript": "^5.2.0",
+    "@types/node": "^20.0.0",
+    "allure-playwright": "^2.0.0",
+    "allure-commandline": "^2.13.10",
+    "glob": "^10.3.3"
+  }
+}

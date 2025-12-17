@@ -1,0 +1,9 @@
+node_modules/
+.playwright/
+playwright-report/
+dist/
+.vscode/
+.vscode/mcp.json
+.idea/
+.env
+npm-debug.log
